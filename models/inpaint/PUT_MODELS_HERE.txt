@@ -1,0 +1,1 @@
+Put inpaint model files in this folder.
