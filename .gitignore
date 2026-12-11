@@ -1,0 +1,22 @@
+# Private Python and tools made by start.bat / start.sh
+.venv/
+.python/
+.uv/
+__pycache__/
+*.pyc
+
+# Model files (too large for GitHub, download them separately)
+models/**/*.safetensors
+models/**/*.ckpt
+models/**/*.pt
+models/**/*.pth
+models/**/*.bin
+models/**/*.onnx
+
+# Generated images
+outputs/
+
+# Secrets and system files
+.env
+.DS_Store
+Thumbs.db
